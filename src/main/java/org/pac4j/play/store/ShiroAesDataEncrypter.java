@@ -1,10 +1,11 @@
 package org.pac4j.play.store;
 
 /**
- * A DataEncrypter based on the Shiro library and AES encryption.
+ * Delegates to {@link JdkAesDataEncrypter} and uses the same AES-GCM format.
  *
  * @author Jerome Leleu
  * @since 6.1.0
+ * @deprecated Use {@link JdkAesDataEncrypter} directly.
  */
 @Deprecated
 public class ShiroAesDataEncrypter implements DataEncrypter {

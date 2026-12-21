@@ -72,6 +72,8 @@ Add the pac4j modules required by your authentication mechanisms at version `6.6
 
 When using `PlayCookieSessionStore`, inject it through Play to derive its encryption key from `play.http.secret.key`. Keep this secret stable and shared across application nodes. If you construct the store manually, provide a `DataEncrypter` with a persistent shared key through its constructor or `setDataEncrypter`. Cookies encrypted with an old key or containing unreadable data are discarded, allowing a new session to be created.
 
+**Upgrading to 14.0.2** changes the format used by `JdkAesDataEncrypter` and the deprecated `ShiroAesDataEncrypter` to AES-GCM. Each encrypted value contains a fresh 12-byte IV, the ciphertext and a 16-byte authentication tag. Neither class accepts legacy AES-ECB data. `PlayCookieSessionStore` discards the old pac4j session entry, so users may need to sign in again. Upgrade all nodes together to avoid alternating between incompatible formats.
+
 ### 3) [Apply security](https://github.com/pac4j/play-pac4j/wiki/Apply-security)
 
 ### 4) [Get the authenticated user profiles](https://github.com/pac4j/play-pac4j/wiki/Get-the-authenticated-user-profiles)

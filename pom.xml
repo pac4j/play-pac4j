@@ -62,7 +62,7 @@
 
     <properties>
         <pac4j.version>6.7.1</pac4j.version>
-        <play.version>3.0.12-76944c25-SNAPSHOT</play.version>
+        <play.version>3.0.12</play.version>
         <java.version>17</java.version>
         <!-- Keep aligned with Play 3.0's Guice dependency and javax.inject support. -->
         <guice.version>6.0.0</guice.version>
