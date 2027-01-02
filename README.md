@@ -84,7 +84,7 @@ Two demo webapps: [play-pac4j-java-demo](https://github.com/pac4j/play-pac4j-jav
 
 ## Versions
 
-The latest released version is **[14.0.2](https://central.sonatype.com/artifact/org.pac4j/play-pac4j_3/14.0.2)**.
+The latest released version is the [![Maven Central](https://img.shields.io/maven-central/v/org.pac4j/play-pac4j_3.svg)](https://central.sonatype.com/artifact/org.pac4j/play-pac4j_3).
 See [development builds](https://github.com/pac4j/play-pac4j/wiki/Next-version) for snapshot usage.
 
 See the [release notes](https://github.com/pac4j/play-pac4j/wiki/Release-notes).
